@@ -11,6 +11,7 @@ export default function Home() {
 		{ title: '阅读练习', icon: '📖', onClick: () => navigate('/read') },
 		{ title: 'AI对话', icon: '🤗', onClick: () => navigate('/chat') },
 		{ title: '单词复习', icon: '🤓', onClick: () => navigate('/review') },
+		{ title: '作文批改', icon: '✏️', onClick: () => navigate('/essay-correction') },
 		{ title: '退出登录', icon: '😭', onClick: () => { localStorage.clear(); sessionStorage.clear(); navigate('/auth'); } },
 		{ title: '问题反馈', icon: '❓', onClick: () => window.open('https://bw4bdu09z49.feishu.cn/share/base/form/shrcnMqHz0kn3K5C9YqTEx3fQTm', '_blank') },
 		{ title: '关于我们', icon: '👀', onClick: () => window.open('https://docs.qq.com/slide/DWER6RWhJVFRib0Rs', '_blank') }

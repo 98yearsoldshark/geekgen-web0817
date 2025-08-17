@@ -40,6 +40,7 @@ const alova = createAlova({
     if (response.status !== 200) {
       throw new Error(json.message);
     } else {
+      // 保留完整的响应结构，而不只是data部分
       return json.data;
     }
   }

@@ -21,6 +21,7 @@ import ClassCreateClass from "./pages/class/pages/class-create-class.tsx";
 import ClassCreateTask from "./pages/class/pages/class-create-task.tsx";
 import ClassJoinClass from "./pages/class/pages/class-join-class.tsx";
 import ClassUpdateClass from "./pages/class/pages/class-update-class.tsx";
+import { EssayCorrectionPage } from "./pages/essay-correction/EssayCorrectionPage.tsx";
 
 const queryClient = new QueryClient();
 
@@ -96,6 +97,10 @@ const router = createBrowserRouter([
             element: <ReadKeep />
           }
         ]
+      },
+      {
+        path: '/essay-correction',
+        element: <EssayCorrectionPage />
       }
     ],
     errorElement: <ErrorPage />
